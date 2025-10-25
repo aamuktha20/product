@@ -1,0 +1,348 @@
+header {
+  display: flex;
+   justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  color: black; 
+  padding-left: 200px;
+}
+dl {
+  justify-content: right;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: large;
+  
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #f8f9fa;
+  background-attachment: fixed;
+  background-size: cover;
+}
+section, header, .about, .feature-container, .contact {
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+
+.main {
+  padding-left: 150px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  background: linear-gradient(145deg, #16222a, #3a6073);
+  color: #f1f1f1;
+  border-radius: 20px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+  justify-content: center; 
+  background: linear-gradient(90deg, #a981d4, #a1afc7);
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(97, 218, 251, 0.6);
+}
+
+.price {
+  font-size: 1.3rem;
+  color: #ffd369;
+}
+
+/* ------------------------
+   FEATURE SECTION
+------------------------- */
+.feature-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  background: linear-gradient(145deg, #134e5e, #71b280);
+  border-radius: 20px;
+}
+
+.feature-box {
+  background: linear-gradient(145deg, #355c7d, #6c5b7b);
+  color: #fdfdfd;
+  border-radius: 15px;
+  width: 500px;
+  height: 150px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* ------------------------
+   INTRO SECTION
+------------------------- */
+.intro {
+  background: url('https://as2.ftcdn.net/jpg/01/61/79/01/1000_F_161790109_fCwzUXYQGOKfyDziupPucpLGzae1XxM2.jpg') no-repeat center center/cover ;
+  width:100%;
+  height: 350px;
+  color: #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px dashed #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+  background: rgba(255,255,255,0.15);
+}
+
+/* ------------------------
+   ABOUT SECTION
+------------------------- */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  background: linear-gradient(145deg, #2b5876, #5078a4);
+  border-radius: 15px;
+  max-width: 1200px;
+  margin: 50px auto;
+  flex-wrap: wrap;
+  gap: 30px;
+  color: #f9f9f9;
+}
+
+.content, .about-left {
+  flex: 1;
+  padding: 30px;
+  min-width: 300px;
+}
+
+.image {
+  flex: 1;
+  text-align: center;
+}
+
+/* ------------------------
+   CONTACT SECTION
+------------------------- */
+
+#contact {
+  background:linear-gradient(rgb(38, 144, 102),rgb(71, 197, 157))
+}
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  margin: auto;
+  padding: 40px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #373b44, #48dbcf);
+  max-width: 800px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+form input, form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 0.8rem;
+  background: linear-gradient(90deg, #89f7fe, #66a6ff);
+  color: #000;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 50%;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #a8edea, #fed6e3);
+}
+
+/* ------------------------
+   MEDIA QUERIES
+------------------------- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .feature-box {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .about img {
+    width: 80%;
+    margin: auto;
+  }
+
+  .contact {
+    padding: 20px;
+  }
+}
+/* ------------------------
+   IMAGE RESPONSIVENESS
+------------------------- */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* For large desktop layout */
+.main img {
+  width: 800px;
+  max-width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.main img:hover {
+  transform: scale(1.05);
+}
+
+/* ------------------------
+   MOBILE VIEW FIXES
+------------------------- */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .main img {
+    width: 90%;
+    max-width: 400px;
+    margin-top: 20px;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about .image img {
+    width: 85%;
+    max-width: 350px;
+  }
+
+  .feature-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature-box {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .specs .feature-box {
+    width: 90%;
+  }
+}
+
+/* ------------------------
+   EXTRA SMALL MOBILE (under 480px)
+------------------------- */
+@media (max-width: 480px) {
+  .main img {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .about .image img {
+    width: 95%;
+    max-width: 300px;
+  }
+
+  .main h1 {
+    font-size: 1.2rem;
+  }
+
+  .price {
+    font-size: 1rem;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Feature boxes more vibrant */
+.feature-box {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  color: #000;
+  border-radius: 15px;
+  width: 500px;
+  height: auto;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* About section brighter */
+.about {
+  background: linear-gradient(135deg, #b385e4, #3ccde3);
+  color: #fff;
+}
+
+/* Specs section brighter */
+.specs {
+  background: linear-gradient(135deg, #376b5b, #05b684);
+  color: #fff;
+}
